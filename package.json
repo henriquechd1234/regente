@@ -1,0 +1,15 @@
+{
+  "name": "site-regente-deploy",
+  "version": "1.0.0",
+  "scripts": {
+    "deploy": "node deploy-frontend.js",
+    "list-files": "node -e \"const d = require('./deploy-frontend.js'); console.log('Files:', d.getFrontendFiles())\"",
+    "install-deps": "npm install axios"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "mysql2": "^3.14.5"
+  }
+}
